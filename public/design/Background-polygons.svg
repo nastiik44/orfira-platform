@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 591" preserveAspectRatio="xMidYMin meet">
+  <!-- Transparent vector reconstruction of the polygon geometry in Background.png. -->
+  <g fill="#fff">
+    <path d="M245 0H273L345 78 223 75Z" opacity=".15"/>
+    <path d="M223 75L345 78 270 201Z" opacity=".11"/>
+    <path d="M345 78L444 0H537L535 43Z" opacity=".21"/>
+    <path d="M270 201L345 78 535 43Z" opacity=".12"/>
+    <path d="M270 201L535 43 405 207Z" opacity=".035"/>
+    <path d="M405 207L535 43 705 228Z" opacity=".14"/>
+    <path d="M535 43L692 17 705 228Z" opacity=".18"/>
+    <path d="M692 17L793 99 769 318 705 228Z" opacity=".21"/>
+    <path d="M668 0H872L793 99Z" opacity=".11"/>
+    <path d="M793 99L872 9 894 169Z" opacity=".07"/>
+    <path d="M894 169L1000 134V224Z" opacity=".04"/>
+    <path d="M139 229L270 201 405 299 139 248Z" opacity=".18"/>
+    <path d="M270 201L405 207 405 299Z" opacity=".22"/>
+    <path d="M139 303L405 299 340 505 139 331Z" opacity=".19"/>
+    <path d="M405 207L705 228 632 315 459 424Z" opacity=".05"/>
+    <path d="M705 228L769 318 632 315Z" opacity=".13"/>
+    <path d="M769 318L894 169 1000 224V403L872 369Z" opacity=".10"/>
+    <path d="M632 315L769 318 750 363Z" opacity=".23"/>
+    <path d="M632 315L750 363 605 425Z" opacity=".26"/>
+    <path d="M405 299L459 424 340 505Z" opacity=".03"/>
+    <path d="M459 424L605 425 532 459 340 505Z" opacity=".27"/>
+    <path d="M139 485L340 505 389 575 184 517 139 490Z" opacity=".24"/>
+    <path d="M532 459L631 579 541 518Z" opacity=".27"/>
+    <path d="M605 425L750 363 768 474Z" opacity=".035"/>
+    <path d="M750 363L872 369 865 449 768 474Z" opacity=".15"/>
+    <path d="M872 369L1000 403V432L865 449Z" opacity=".035"/>
+    <path d="M605 425L768 474 750 518 631 579Z" opacity=".20"/>
+    <path d="M768 474L832 518H750Z" opacity=".28"/>
+    <path d="M865 449L1000 432V512L854 571Z" opacity=".24"/>
+  </g>
+  <g fill="#4372EF">
+    <path d="M535 0H668L692 17 535 43Z" opacity=".10"/>
+    <path d="M793 99L894 169 769 318Z" opacity=".08"/>
+    <path d="M405 207L459 424 405 299Z" opacity=".035"/>
+    <path d="M894 169L1000 224V134Z" opacity=".025"/>
+  </g>
+</svg>

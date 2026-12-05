@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {existsSync,readFileSync} from 'node:fs';
+import {lesson2} from '../server/lesson2-data.mjs';
+import {lesson2Tasks} from '../server/lesson2-tasks.mjs';
+import {parseTime,makeChapters,activeChapter} from '../src/lib/chapters.mjs';
+test('lesson 2: 11 continuous chapters with one common model',()=>{const times=[0,20,125,505,655,925,1130,1310,1420,1730,1960,1978];assert.equal(lesson2.stages.length,11);const {chapters}=makeChapters(lesson2.stages,1978.247256);for(const [i,s] of lesson2.stages.entries()){assert.equal(parseTime(s.time),times[i]);assert.equal(parseTime(s.endTime),times[i+1]);assert.equal(s.modelUrl,'');assert.equal(activeChapter(chapters,times[i]).id,s.id);assert.equal(activeChapter(chapters,times[i+1]-.1).id,s.id);}assert.equal(chapters.at(-1).end,1978.247256);});
+test('lesson 2: one finite hotspot per stage',()=>{assert.equal(lesson2.spots.length,11);for(const s of lesson2.stages){const points=lesson2.spots.filter(p=>p.stageId===s.id);assert.equal(points.length,1);assert.equal(points[0].time,s.time);assert.equal(points[0].position.length,3);assert.ok(points[0].position.every(p=>Number.isFinite(p)&&Math.abs(p)<=1.401));}});
+test('lesson 2: bundled media and valid GLB signature',()=>{for(const u of [lesson2.videoUrl,lesson2.modelUrl,'/videos/prong-ring-poster.jpg'])assert.ok(existsSync(new URL('../server/lesson-media'+u,import.meta.url)));const b=readFileSync(new URL('../server/lesson-media'+lesson2.modelUrl,import.meta.url));assert.equal(b.subarray(0,4).toString(),'glTF');assert.equal(b.readUInt32LE(8),b.length);});
+test('lesson 2: test and practical assignment',()=>{assert.equal(lesson2Tasks.length,2);for(const q of lesson2Tasks[0].questions){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.ok(Number.isInteger(q.correctIndex)&&q.correctIndex>=0&&q.correctIndex<4);}assert.ok(lesson2Tasks[1].questions.length>=3);});

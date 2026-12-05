@@ -1,0 +1,47 @@
+/* Mobile dashboard layout, loaded after desktop styles. */
+@media(max-width:900px){
+ .dashShell.orfira-v101,.sApp,.sApp.sCollapsed{display:block!important;grid-template-columns:none;min-width:0;width:100%;max-width:100%;margin:0;padding:0}
+ .orfira-v101 .orfira-mobile-bar,.sApp .orfira-mobile-bar{position:sticky;top:0;z-index:105;display:flex;align-items:center;gap:16px;padding:8px 12px;background:#fff;height:60px;border-bottom:1px solid #DCE3EF}
+ .orfira-mobile-bar img{display:block;width:140px;max-width:calc(100% - 60px);height:44px;object-fit:contain;object-position:left center;flex-shrink:1}
+ .orfira-mobile-toggle{display:grid;place-items:center;width:44px;height:44px;flex:none;background:#F0F2F4;border:0;border-radius:8px;color:#16191F;cursor:pointer}
+ .orfira-mobile-backdrop{display:block;position:fixed;inset:60px 0 0;z-index:101;background:#16191F66;border:0}
+ .orfira-v101 .tSide,.orfira-v101.orfira-sidebar-compact .tSide,.sApp .sSidebar,.sApp.sCollapsed .sSidebar{box-sizing:border-box;position:fixed!important;top:60px;left:0;bottom:0;right:auto;z-index:104;width:min(264px,88vw);min-width:0;height:calc(100dvh - 60px);min-height:0;padding:12px;overflow:auto;overscroll-behavior:contain;background:#fff;transform:translateX(-110%);visibility:hidden;pointer-events:none;transition:transform .2s,visibility .2s}
+ .orfira-v101 .tSide.orfira-mobile-open,.sApp .sSidebar.sSidebarOpen{transform:translateX(0);visibility:visible;pointer-events:auto}
+ .orfira-v101 .orfira-side-brand,.sApp .sSidebarBrand{display:none!important}
+ .orfira-v101 .tSideBottom{display:block;margin-top:auto}
+ .orfira-v101 .tNav button,.orfira-v101 .tSideBottom>button,.sApp .sSidebar button,.sApp.sCollapsed .sSidebar button{justify-content:flex-start;padding:10px 12px;min-height:44px;white-space:normal;text-align:left}
+ .orfira-v101 .tNav button span,.orfira-v101.orfira-sidebar-compact .tNav button span,.orfira-v101 .orfira-side-action button span,.orfira-v101.orfira-sidebar-compact .orfira-side-action button span,.orfira-v101 .tProfile div,.orfira-v101.orfira-sidebar-compact .tProfile div,.sApp.sCollapsed .sNavText,.sApp.sCollapsed .sIdentityText,.sApp.sCollapsed .sRole{display:block!important}
+ .orfira-v101 .orfira-side-action button{width:100%;justify-content:flex-start;padding:10px 12px;min-height:44px}
+ .orfira-v101 .tSideBottom>button span.orfira-avatar{display:grid!important}
+ .orfira-v101 .tProfile,.sApp .sIdentity{justify-content:flex-start!important}
+ .orfira-v101 .tMain,.sApp .sShell{display:block;width:100%;min-width:0;max-width:100%;margin:0;padding:0}
+ .orfira-v101 .tContent{margin:8px;padding:clamp(10px,2.2vw,20px);min-height:calc(100dvh - 76px)}
+ .sApp .sMain{padding:clamp(10px,2.2vw,24px);min-height:calc(100dvh - 60px)}
+ .orfira-v101 .orfira-home-intro,.sApp .sPageHead{flex-wrap:wrap;gap:12px}
+ .orfira-v101 .orfira-home-intro h1,.sApp .sPageHead h1{font-size:clamp(20px,4vw,28px);line-height:1.25;overflow-wrap:anywhere}
+ .orfira-v101 .orfira-home-badges{flex-wrap:wrap}
+ .orfira-v101 .orfira-home-actions,.orfira-v101 .orfira-home-attention,.orfira-v101 .orfira-home-disciplines{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sApp .sApprovedMedia,.sApp .sApprovedInfo{grid-template-columns:1fr}
+ .sApp .sApprovedLesson{padding:12px}
+}
+@media(max-width:540px){
+ .orfira-v101 .orfira-home-actions,.orfira-v101 .orfira-home-attention,.orfira-v101 .orfira-home-disciplines,.sApp .sGrid{grid-template-columns:1fr}
+ .orfira-v101 .orfira-home-actions button,.orfira-v101 .orfira-home-attention button,.orfira-v101 .orfira-home-disciplines button{min-width:0}
+ .sApp .sStats{flex-wrap:wrap}
+ .sApp .sApprovedMedia>div{height:clamp(210px,75vw,320px)}
+ .sApp .sApprovedActions button{min-width:0;white-space:normal}
+}
+
+@media(max-width:900px){
+ .sApp .sStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px}
+ .sApp .sStats>div{min-width:0;padding:12px 8px;overflow-wrap:anywhere}
+ .sApp .sStats>div span{font-size:12px;white-space:normal}
+ .sApp .sPageHead>div:first-child,.sApp .sCard,.sApp .sGrid{min-width:0;max-width:100%}
+ .sApp .sCard h3,.sApp .sSectionTitle h2{overflow-wrap:anywhere}
+ .sApp .sSectionTitle{gap:8px;flex-wrap:wrap}
+ .sApp .sSectionTitle button{flex:none}
+ .sApp .sSidebar,.sApp.sCollapsed .sSidebar,.orfira-v101 .tSide,.orfira-v101.orfira-sidebar-compact .tSide{display:none!important}
+ .sApp .sSidebar.sSidebarOpen,.sApp.sCollapsed .sSidebar.sSidebarOpen,.orfira-v101 .tSide.orfira-mobile-open,.orfira-v101.orfira-sidebar-compact .tSide.orfira-mobile-open{display:flex!important;flex-direction:column}
+ .orfira-v101.orfira-sidebar-compact .orfira-side-action button{width:100%;margin:0}
+ .sApp.sCollapsed .sSidebar .sIdentityText{display:block!important}
+}

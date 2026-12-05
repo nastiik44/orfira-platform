@@ -1,0 +1,65 @@
+/* Manrope is installed through Fontsource and served by Vite, including Cyrillic. */
+:root, body, button, input, select, textarea {font-family:Manrope,Arial,sans-serif;}
+.authLogo img {display:block;max-width:230px;width:100%;height:auto;margin:auto;object-fit:contain;}
+.orfira-profile-avatar{display:inline-grid;place-items:center;overflow:hidden;flex:none;border-radius:50%;background:#D2DEF6;color:#4372EF;font-weight:600;}
+.orfira-profile-avatar img{width:100%;height:100%;object-fit:cover;display:block;}
+.orfira-profile-dialog{color:#16191F;background:white;border:1px solid #B4BCCA;border-radius:12px;padding:24px;width:min(460px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;font:400 14px Manrope,Arial,sans-serif;}
+.orfira-profile-dialog::backdrop{background:#16191F88;}
+.orfira-profile-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;gap:12px;}
+.orfira-profile-heading h2{font-size:20px;font-weight:600;margin:0;}
+.orfira-profile-close{background:#F0F2F4;color:#16191F;border:0;border-radius:6px;width:32px;height:32px;font-size:23px;cursor:pointer;}
+.orfira-profile-summary{display:flex;gap:16px;align-items:center;overflow-wrap:anywhere;}
+.orfira-profile-summary>.orfira-profile-avatar{width:64px;height:64px;font-size:26px;}
+.orfira-profile-summary p{margin:4px 0;color:#4A5468;}.orfira-profile-summary small,.orfira-profile-groups{color:#4A5468;}
+.orfira-profile-groups{padding:16px 0;margin:0;}.orfira-profile-dialog form{display:grid;gap:12px;}
+.orfira-profile-dialog form label{display:grid;gap:6px;font-weight:500;}
+.orfira-profile-dialog input{width:100%;min-width:0;padding:10px 12px;border:1px solid #B4BCCA;border-radius:6px;background:#F0F2F4;color:#16191F;font:inherit;}
+.orfira-profile-actions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;margin-top:12px;}
+.orfira-profile-primary,.orfira-profile-secondary{border:0;border-radius:6px;padding:10px 14px;font:500 13px Manrope,Arial,sans-serif;cursor:pointer;}
+.orfira-profile-primary{background:#4372EF;color:white;}.orfira-profile-secondary{background:#F0F2F4;color:#16191F;}.orfira-profile-error{color:#9D1D1D;margin:0;}
+.orfira-profile-dialog button:disabled{opacity:.55;cursor:default;}
+.orfira-chapter-player{position:relative;width:100%;height:100%;min-height:0;background:#0B0C0F;color:#fff;display:flex;flex-direction:column;overflow:hidden;isolation:isolate;}
+.orfira-chapter-player video,.sApprovedVideo .orfira-chapter-player video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;cursor:pointer;}
+.orfira-chapter-player:fullscreen{height:100%;width:100%;border-radius:0;}
+.orfira-player-big-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;border:0;border-radius:12px;background:#4372EF;color:white;width:66px;height:46px;display:grid;place-items:center;cursor:pointer;}
+.orfira-player-controls{position:absolute;z-index:3;bottom:0;left:0;right:0;padding:28px 12px 8px;background:linear-gradient(transparent,#0B0C0Fdd 48%,#0B0C0F);}
+.orfira-chapter-track{position:relative;height:20px;display:flex;align-items:center;}
+.orfira-chapter-segments{width:100%;height:6px;display:flex;gap:2px;pointer-events:none;}
+.orfira-chapter-segments>div{flex-basis:0;min-width:1px;background:#B4BCCA88;border-radius:1px;overflow:hidden;}
+.orfira-chapter-segments span{height:100%;display:block;background:#5883F5;}
+.orfira-chapter-track>input{appearance:none;position:absolute;inset:0;width:100%;height:20px;margin:0;background:transparent;cursor:pointer;outline-offset:3px;}
+.orfira-chapter-track>input::-webkit-slider-thumb{appearance:none;width:12px;height:12px;border-radius:50%;background:#5883F5;border:1px solid white;}
+.orfira-chapter-track>input::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:#5883F5;border:1px solid white;}
+.orfira-chapter-tooltip{position:absolute;bottom:24px;transform:translateX(-50%);max-width:90%;width:max-content;padding:6px 10px;background:#16191F;color:#fff;border-radius:6px;font-size:12px;pointer-events:none;white-space:normal;overflow-wrap:anywhere;box-shadow:0 2px 6px #0005;}
+.orfira-player-row{display:flex;align-items:center;gap:8px;min-width:0;}
+.orfira-player-row button{background:transparent;color:#fff;border:0;padding:4px;display:grid;place-items:center;cursor:pointer;flex:none;}
+.orfira-player-row select,.sApp .orfira-player-row select{background:#16191F;color:white;border:1px solid #4A5468;padding:3px;border-radius:4px;font:inherit;font-size:12px;max-width:65px;appearance:auto;}
+.orfira-player-time{font-size:11px;white-space:nowrap;font-variant-numeric:tabular-nums;}.orfira-player-chapter{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;}
+.orfira-player-volume{width:42px;accent-color:#5883F5;min-width:0;}.orfira-player-error{position:absolute;top:10%;left:10%;right:10%;background:#16191F;padding:12px;z-index:3;text-align:center;}
+.orfira-v101 .orfira-editor-video-box .orfira-upload-video{bottom:auto;top:10px;right:10px;z-index:4;}
+.orfira-current-stage{display:inline!important;color:#4372EF;font-weight:600;}.orfira-spot-stage{display:flex;flex-wrap:wrap;align-items:center;gap:8px;}.orfira-spot-stage select{max-width:100%;padding:8px;border:1px solid #B4BCCA;border-radius:6px;}
+.orfira3d .orfiraSpot{width:11px;height:11px;background:#5883F5;border:2px solid #fff;box-shadow:0 0 0 4px #5883F54d;animation:orfira-point-pulse 1.8s ease-out infinite;}
+@keyframes orfira-point-pulse{0%,100%{box-shadow:0 0 0 3px #5883F566;}50%{box-shadow:0 0 0 8px #5883F500;}}
+@media(prefers-reduced-motion:reduce){.orfira3d .orfiraSpot{animation:none;}}
+@media(max-width:600px){.orfira-player-volume{display:none;}.orfira-player-controls{padding:24px 8px 8px;}.orfira-player-row{gap:4px;}.orfira-player-chapter{font-size:11px;}.orfira-profile-dialog{padding:16px;}}
+
+.orfira-v101 .orfira-avatar.orfira-profile-avatar{font-size:14px;color:#fff;background:#16191F;}
+.sSidebar .orfira-profile-dialog .orfira-profile-primary,.orfira-v101 .orfira-profile-dialog .orfira-profile-primary{background:#4372EF;color:white;justify-content:center;min-height:40px;}
+.sSidebar .orfira-profile-dialog .orfira-profile-secondary,.orfira-v101 .orfira-profile-dialog .orfira-profile-secondary{background:#F0F2F4;color:#16191F;justify-content:center;min-height:40px;}
+.sSidebar .orfira-profile-dialog .orfira-profile-close{padding:0;min-height:32px;justify-content:center;}
+.orfira-v101 .orfira-profile-dialog .orfira-profile-avatar,.sSidebar .orfira-profile-dialog .orfira-profile-avatar{font-size:26px;}
+@media (max-width:760px){.sCollapsed .sSidebarOpen .sIdentityText{display:block!important;}.sCollapsed .sSidebarOpen button{justify-content:flex-start;}.sCollapsed .sSidebarOpen .sIdentity{justify-content:flex-start;}.sSidebar .orfira-profile-dialog .orfira-profile-actions button{justify-content:center;} .orfira-v101 .tContent{margin:8px;padding:12px;}.orfira-v101 .orfira-lesson-tabs{gap:16px;flex-wrap:wrap;}.orfira-v101 .orfira-lesson-toolbar{min-width:0;}.orfira-v101 .tTop{padding:12px 8px;}.orfira-v101 .tTop span:last-child{display:none;}}
+
+/* v1.2.1: modal lives in document.body, independent of sidebar styles. */
+.orfira-profile-dialog{padding:0;box-sizing:border-box;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px);}
+.orfira-profile-dialog .orfira-profile-heading{position:sticky;top:0;z-index:2;background:#fff;margin:0;padding:16px 24px;border-bottom:1px solid #F0F2F4;min-height:64px;}
+.orfira-profile-dialog .orfira-profile-heading h2{min-width:0;line-height:1.35;font-size:20px;letter-spacing:normal;}
+.orfira-profile-dialog .orfira-profile-close{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;padding:0;border:1px solid #B4BCCA;border-radius:8px;background:#F0F2F4;color:#16191F;cursor:pointer;}
+.orfira-profile-dialog .orfira-profile-close img{display:block;width:18px;height:18px;}
+.orfira-profile-dialog .orfira-profile-close:hover:not(:disabled){background:#D2DEF6;border-color:#4372EF;}
+.orfira-profile-dialog button:focus-visible{outline:2px solid #4372EF;outline-offset:3px;}
+.orfira-profile-dialog>.orfira-profile-summary{margin:20px 24px 0;}
+.orfira-profile-dialog>.orfira-profile-groups{margin:0 24px;}
+.orfira-profile-dialog>form,.orfira-profile-dialog>.orfira-profile-actions{margin:0 24px 24px;}
+.orfira-profile-dialog .orfira-profile-actions button{min-height:40px;}
+@media(max-width:600px){.orfira-profile-dialog .orfira-profile-heading{padding:12px 16px;}.orfira-profile-dialog .orfira-profile-heading h2{font-size:18px;}.orfira-profile-dialog>.orfira-profile-summary{margin:16px 16px 0;}.orfira-profile-dialog>.orfira-profile-groups{margin:0 16px;}.orfira-profile-dialog>form,.orfira-profile-dialog>.orfira-profile-actions{margin:0 16px 16px;}}

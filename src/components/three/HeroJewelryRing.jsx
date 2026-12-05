@@ -1,7 +1,7 @@
 
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Canvas, useFrame, useThree } from '@react-three/fiber';
-import { Environment, Lightformer, useGLTF } from '@react-three/drei';
+import { Environment, Lightformer, OrbitControls, useGLTF } from '@react-three/drei';
 import * as THREE from 'three';
 
 export const HERO_RINGS = {
@@ -48,6 +48,17 @@ function FrameTicker() {
     return () => window.clearInterval(id);
   }, [invalidate]);
 
+  return null;
+}
+
+function FitTwinCamera() {
+  const {camera, size, invalidate} = useThree();
+  useEffect(() => {
+    const wide = window.matchMedia('(min-width: 1200px)').matches;
+    camera.zoom = Math.max(0.1, Math.min(size.width / (wide ? 6.25 : 7.7), size.height / (wide ? 6.15 : 6.8)));
+    camera.updateProjectionMatrix();
+    invalidate();
+  }, [camera, size.width, size.height, invalidate]);
   return null;
 }
 
@@ -229,13 +240,14 @@ export function HeroTwinRings() {
       {visible && (
         <Canvas
           {...canvasProps}
+          orthographic
           camera={{
-            position: [0, 0, 9.2],
-            fov: 36,
+            position: [0, 0, 12],
             near: 0.1,
             far: 100,
           }}
         >
+          <FitTwinCamera />
           <FrameTicker />
           <StudioLights />
 
@@ -268,6 +280,7 @@ export default function HeroJewelryRing({
   kind = 'eternity',
   className = '',
   speed = 0.06,
+  interactive = false,
 }) {
   const ref = useRef(null);
   const visible = useVisible(ref, '80px');
@@ -282,21 +295,22 @@ export default function HeroJewelryRing({
         <Canvas
           {...canvasProps}
           camera={{
-            position: [0, 0, 5.8],
+            position: [0, 0, 7.5],
             fov: 38,
             near: 0.1,
             far: 100,
           }}
         >
-          <FrameTicker />
+          {!interactive && <FrameTicker />}
           <StudioLights />
+          {interactive && <OrbitControls makeDefault enablePan={false} enableDamping minDistance={4.5} maxDistance={10} />}
 
           <Suspense fallback={null}>
             <Ring
               kind={kind}
               size={3.3}
               tilt={-0.2}
-              speed={speed}
+              speed={interactive ? 0 : speed}
             />
           </Suspense>
         </Canvas>

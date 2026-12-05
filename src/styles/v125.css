@@ -1,0 +1,48 @@
+
+.orfira-groups-card button.orfira-copy-done{color:#246b38;background:#E9F5E9;border-color:#3CEC3F}
+.sApprovedTimes button.orfira-chapter-link{display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;padding:7px 8px;border-radius:6px;color:#16191F;line-height:1.45;font:inherit}
+.sApprovedTimes .orfira-chapter-link span:first-child{color:#4372EF;font-variant-numeric:tabular-nums;flex:0 0 48px}
+.sApprovedTimes .orfira-chapter-link:hover,.sApprovedTimes .orfira-chapter-link.is-current{background:#F0F2F4;color:#4372EF}
+.sApprovedTimes .orfira-chapter-link.is-current{font-weight:600}
+.orfira3d .orfiraSpot.is-selected{animation:none;background:#4372EF;box-shadow:0 0 0 3px #9FB8F9}
+.orfira3d .orfiraSpot:focus-visible,.orfira-hotspot-card button:focus-visible,.orfira-chapter-link:focus-visible{outline:2px solid #4372EF;outline-offset:3px}
+.orfira3d .orfiraComment.orfira-hotspot-card{width:min(270px,calc(100% - 24px));max-width:calc(100% - 24px);max-height:46%;overflow:auto;bottom:12px;right:12px;padding:12px;border-radius:12px;box-shadow:0 4px 20px #0002;font:400 12px/1.5 Manrope,Arial,sans-serif}
+.orfira-hotspot-card strong{display:block;font-size:13px;font-weight:700;padding-right:28px}
+.orfira-hotspot-card p{margin:8px 0;overflow-wrap:anywhere}
+.orfira-hotspot-card button.orfiraClose{position:absolute;top:6px;right:6px;width:28px;height:28px;padding:5px;border:0;border-radius:6px;background:#F0F2F4;display:grid;place-items:center;cursor:pointer}
+.orfira-hotspot-card .orfiraClose img{width:16px;height:16px}
+.orfira-hotspot-card button.orfira-hotspot-seek{border:0;background:#4372EF;color:white;border-radius:8px;padding:8px 10px;font:600 12px Manrope,Arial,sans-serif;cursor:pointer;width:100%}
+.orfira-hotspot-card button.orfira-hotspot-seek:hover{background:#365FD5}
+
+.orfira-password-panel{background:white;border-radius:12px;padding:24px;width:min(420px,90vw);font:inherit}
+.orfira-password-form{display:grid;gap:12px;width:100%}
+.orfira-password-form label{display:grid;gap:6px;font-size:13px;font-weight:600}
+.orfira-password-form input{border:1px solid #B4BCCA;padding:12px;border-radius:8px;font:inherit;width:100%;box-sizing:border-box}
+.orfira-password-form p{font-size:13px;color:#4A5468}
+.orfira-password-form .orfira-profile-primary,.orfira-password-form .orfira-profile-secondary{border:0;border-radius:8px;padding:12px;font:600 13px Manrope,Arial,sans-serif;cursor:pointer}
+.orfira-password-form .orfira-profile-primary{background:#4372EF;color:white}
+.orfira-password-form .orfira-profile-secondary{background:#F0F2F4;color:#16191F}
+
+.orfira-groups-card button.orfira-copy-done img{width:14px;height:14px;vertical-align:middle}
+.orfira3d .orfiraComment:not(.orfira-hotspot-card) button{padding:8px 10px;border:0;border-radius:8px;font:600 12px Manrope,Arial,sans-serif;background:#F0F2F4;color:#16191F}
+.orfira3d .orfiraComment:not(.orfira-hotspot-card) button:first-of-type{background:#4372EF;color:white}
+
+/* Final compact typography, consistent with Orfira tokens. */
+.sApp .sEmpty{padding:32px 24px;min-height:0;gap:12px}
+.sApp .sEmpty h2{font:600 clamp(20px,2.4vw,28px)/1.35 Manrope,Arial,sans-serif;letter-spacing:normal;margin:8px 0}
+.sApp .sEmpty p{font:400 14px/1.6 Manrope,Arial,sans-serif;max-width:440px;margin:0 auto 12px}
+.sApp .sEmpty>svg{width:32px;height:32px}
+.authScreen .authForm.orfira-password-panel{box-sizing:border-box;width:min(440px,calc(100vw - 32px));padding:24px;text-align:left}
+.authScreen .orfira-password-panel h2{font:700 24px/1.35 Manrope,Arial,sans-serif;letter-spacing:normal;margin:0 0 16px;text-align:left}
+.authScreen .orfira-password-panel .orfira-password-form p{font:400 14px/1.5 Manrope,Arial,sans-serif;margin:0 0 4px;text-align:left}
+.authScreen .orfira-password-panel .orfira-password-form label{text-align:left;font:600 14px/1.4 Manrope,Arial,sans-serif}
+.authScreen .orfira-password-panel .orfira-password-form input{font:400 14px/1.4 Manrope,Arial,sans-serif;padding:12px;min-height:44px}
+.orfira-groups-card .orfira-invite-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.orfira-groups-card .orfira-invite-row .orfira-copy-button{margin-left:auto;min-width:116px;flex-shrink:0;text-align:center}
+
+/* v1.2.7 — secondary destructive action, using the existing Orfira palette. */
+.orfira-v101 .orfira-delete-content{font-family:Manrope,Arial,sans-serif!important;font-size:13px!important;font-weight:600!important;color:#9D1D1D!important;background:#fff!important;border:1px solid #E5B8B8!important;border-radius:8px!important;padding:8px 12px!important;min-height:36px;cursor:pointer;white-space:nowrap;display:inline-flex!important;align-items:center;justify-content:center}
+.orfira-v101 .orfira-delete-content:hover:not(:disabled){background:#F9DBDB!important}
+.orfira-v101 .orfira-delete-content:focus-visible{outline:2px solid #9D1D1D;outline-offset:2px}
+.orfira-v101 .orfira-delete-content:disabled{opacity:.5;cursor:default}
+.orfira-v101 .tInline:has(.orfira-delete-content){flex-wrap:wrap;gap:8px}

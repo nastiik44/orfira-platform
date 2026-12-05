@@ -1,14 +1,34 @@
+# Dependencies and build artifacts
 node_modules/
 dist/
 .vite/
+coverage/
+
+# Secrets
 .env
 .env.*
 !.env.example
+*.local
+
+# System files and logs
 .DS_Store
 Thumbs.db
+__MACOSX/
+._*
 *.log
 npm-debug.log*
+
+# Private user files and service data
 server/data/*
 !server/data/.gitkeep
-*.local
-coverage/
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Closed course materials and large videos
+server/lesson-media/
+public/videos/*.mp4
+
+# Archives
+*.zip
+*.rar
+*.7z

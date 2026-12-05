@@ -1,4 +1,27 @@
 import React from 'react';
-import {ArrowRight,Box,Play} from 'lucide-react';
+import {ArrowRight} from 'lucide-react';
 import HeroJewelryRing from '../three/HeroJewelryRing';
-export default function FeaturesSection(){return (<section className="demoSection" id="features"><div className="wrap"><div className="sectionLabel">02 / ВОЗМОЖНОСТИ</div><div className="demoHeader"><h2>Видео и 3D.<br/><em>В одном уроке.</em></h2><p>В уроке видеозапись и интерактивная модель дополняют друг друга. Преподаватель добавляет пояснения и этапы, а студент исследует детали изделия.</p></div><div className="demoGrid" id="demo"><div className="fakeVideo"><div className="panelTop"><span>01 / ВИДЕОУРОК</span><span>RECORDED</span></div><video className="orfiraDemoVideo" src="/videos/bezel-ring-demo.mp4" poster="/videos/bezel-ring-poster.jpg" controls playsInline preload="none" aria-label="Фрагмент видеолекции Саньял Дези"/></div><div className="fake3d live3d"><div className="panelTop"><span>02 / ИНТЕРАКТИВНАЯ МОДЕЛЬ</span><Box size={18}/></div><HeroJewelryRing kind="eternity" className="demoRealRing" speed={0.11}/></div></div><div className="demoFoot"><span>Вращайте 3D-модель и изучайте детали. Фрагмент видеолекции: Саньял Дези, используется с разрешения автора.</span><a href="#contact">Обсудить подключение <ArrowRight size={17}/></a></div></div></section>);}
+
+export default function FeaturesSection(){
+ return <section className="demoSection" id="features">
+  <div className="wrap">
+   <div className="demoHeader">
+    <h2>Видео и 3D<br/><em>в одном уроке</em></h2>
+    <p>В уроке видеозапись и интерактивная модель дополняют друг друга. Преподаватель добавляет пояснения и этапы, а студент исследует детали изделия.</p>
+   </div>
+   <div className="demoGrid" id="demo">
+    <figure className="demoPanel">
+     <figcaption>Фрагмент видеолекции</figcaption>
+     <div className="demoMedia"><video src="/demo/bezel-ring-preview.mp4" poster="/demo/bezel-ring-preview.jpg" controls playsInline preload="metadata" aria-label="Фрагмент видеолекции"/></div>
+     <p className="demoCredit">Автор видеолекции: Саньял Дези</p>
+    </figure>
+    <figure className="demoPanel">
+     <figcaption>Интерактивная модель</figcaption>
+     <div className="demoMedia demoModel"><HeroJewelryRing kind="eternity" className="demoRealRing" interactive/></div>
+     <p className="demoCredit">Вращайте модель мышью или пальцем, приближайте колесом или жестом</p>
+    </figure>
+   </div>
+   <div className="demoFoot"><a href="#contact">Обсудить подключение <ArrowRight size={17}/></a></div>
+  </div>
+ </section>;
+}

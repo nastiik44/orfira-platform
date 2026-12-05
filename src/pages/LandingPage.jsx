@@ -9,6 +9,6 @@ import PricingSection from '../components/landing/PricingSection';
 import ResultsSection from '../components/landing/ResultsSection';
 import FaqSection from '../components/landing/FaqSection';
 import ContactSection from '../components/landing/ContactSection';
-export default function LandingPage({onNavigate}){
- return <div className="orfiraLanding"><Header onNavigate={onNavigate}/><main id="top"><HeroSection/><AboutSection/><FeaturesSection/><OrganizationsSection/><PricingSection/><ResultsSection/><FaqSection/><ContactSection/></main><Footer/></div>;
+export default function LandingPage({onNavigate,signedIn}){
+ return <div className="orfiraLanding"><Header onNavigate={onNavigate} signedIn={signedIn}/><main><HeroSection/><AboutSection/><FeaturesSection/><OrganizationsSection/><PricingSection/><ResultsSection/><FaqSection/><ContactSection/></main><Footer/></div>;
 }

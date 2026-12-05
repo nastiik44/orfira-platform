@@ -1,14 +1,25 @@
 {
   "name": "orfira-platform",
   "private": true,
-  "version": "1.0.28",
+  "version": "1.2.14",
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
     "build": "vite build",
     "preview": "vite preview",
     "server": "node server/index.mjs",
-    "dev:all": "node scripts/dev.mjs"
+    "dev:all": "node scripts/dev.mjs",
+    "create-teacher": "node server/create-teacher.mjs",
+    "seed": "node server/seed.mjs",
+    "dev:lan": "node scripts/dev.mjs --lan",
+    "seed:content": "node server/seed-content.mjs",
+    "update:lesson1": "node server/update-lesson1.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "rename:lessons": "node server/rename-lessons.mjs",
+    "update:lesson2": "node server/update-lesson2.mjs",
+    "update:tests": "node server/update-tests.mjs",
+    "finalize:content": "node server/finalize-content.mjs",
+    "start": "node server/start.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.6",
@@ -19,6 +30,11 @@
     "react-dom": "^19.1.0",
     "three": "^0.180.0",
     "typescript": "^5.9.0",
-    "vite": "^7.0.0"
+    "vite": "^7.0.0",
+    "pg": "^8.13.1",
+    "@fontsource/manrope": "5.3.0"
+  },
+  "engines": {
+    "node": ">=20.19"
   }
 }
