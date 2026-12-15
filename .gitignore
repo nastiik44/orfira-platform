@@ -18,15 +18,6 @@ __MACOSX/
 *.log
 npm-debug.log*
 
-# Private user files and service data
-server/data/*
-!server/data/.gitkeep
-server/uploads/*
-!server/uploads/.gitkeep
-
-# Closed course materials and large videos
-server/lesson-media/
-public/videos/*.mp4
 
 # Archives
 *.zip
